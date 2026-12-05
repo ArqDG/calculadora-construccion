@@ -125,7 +125,7 @@ footer{
 <div class="card">
 <h3>Ladrillo Común</h3>
 <p>Sistema tradicional</p>
-Lago (m)
+Largo (m)
 <input id="l1" type="number" inputmode="numeric" pattern="[0-9]*" placeholder="">
 Alto (m)
 <input id="a1" type="number" inputmode="numeric" pattern="[0-9]*" placeholder="">
@@ -149,7 +149,7 @@ Tipo de mezcla
 <div class="card">
 <h3>Ladrillo Hueco</h3>
 <p>Mayor rendimiento</p>
-Lago (m)
+Largo (m)
 <input id="l2" type="number" inputmode="numeric" pattern="[0-9]*" placeholder="">
 Alto (m)
 <input id="a2" type="number" inputmode="numeric" pattern="[0-9]*" placeholder="">
@@ -176,7 +176,7 @@ Tipo de mezcla
 <div class="card">
 <h3>Retak</h3>
 <p>Alta eficiencia térmica</p>
-Lago (m)
+Largo (m)
 <input id="l3" type="number" inputmode="numeric" pattern="[0-9]*" placeholder="">
 Alto (m)
 <input id="a3" type="number" inputmode="numeric" pattern="[0-9]*" placeholder="">
@@ -300,7 +300,7 @@ m²: ${m.toLocaleString('es-AR', {
 <b>Total ladrillos:</b> ${totalLadrillos}<br> (incluye 5% desperdicio)<br><br>
 
 <b>Cal:</b> ${(d.c * m * 1.05).toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} kg<br>
-b>Cemento:</b> ${(d.ce * m * 1.05).toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} kg<br>
+<b>Cemento:</b> ${(d.ce * m * 1.05).toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} kg<br>
 <b>Arena:</b> ${formatoM3(d.a*m*1.05)} m³
 `;
 }
