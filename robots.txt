@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arqdg.github.io/calculadora-construccion/sitemap.xml
