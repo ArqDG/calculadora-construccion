@@ -129,12 +129,29 @@ footer{
   padding:15px;
   color:#aaa;
   font-size:12px;
+}
 
 .logo{
   width:80px;
   margin-bottom:10px;
 }
 }
+
+/* Categorías de herramientas */
+.categorias-wrap{max-width:1200px;margin:8px auto 34px;padding:0 20px;}
+.categorias-titulo{text-align:center;margin:10px 0 18px;color:#fff;font-size:25px;}
+.categorias-subtitulo{text-align:center;color:#ccc;margin:-8px 0 22px;font-size:14px;}
+.categorias-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.categoria-card{display:block;text-decoration:none;color:#fff;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(10px);border-radius:16px;padding:20px;transition:.25s;box-shadow:0 8px 24px rgba(0,0,0,.25);}
+.categoria-card:hover{transform:translateY(-4px);background:rgba(255,255,255,.14);border-color:#fe9307;}
+.categoria-card h3{color:#fe9307;margin:0 0 9px;font-size:19px;}
+.categoria-card p{color:#e4e4e4;font-size:14px;line-height:1.5;margin:0 0 12px;}
+.categoria-card span{font-size:13px;color:#70c9ff;font-weight:600;}
+.pro-banner{max-width:1160px;margin:0 auto 30px;padding:19px 22px;border-radius:15px;background:linear-gradient(110deg,rgba(0,91,170,.35),rgba(254,147,7,.16));border:1px solid rgba(255,255,255,.16);text-align:center;}
+.pro-banner h2{color:#fe9307;font-size:21px;margin:0 0 7px;}
+.pro-banner p{color:#eee;font-size:14px;line-height:1.5;margin:0;}
+@media(max-width:650px){.categorias-grid{grid-template-columns:1fr;}.categorias-titulo{font-size:22px;}.categoria-card{padding:17px;}}
+
 </style>
 </head>
 
@@ -222,6 +239,38 @@ Espesor de muro
 </div>
 
 </div>
+
+
+<section id="categorias-herramientas" class="categorias-wrap" aria-labelledby="categorias-titulo">
+  <h2 id="categorias-titulo" class="categorias-titulo">Más herramientas de construcción</h2>
+  <p class="categorias-subtitulo">Explorá las calculadoras y herramientas organizadas por etapa de obra.</p>
+  <div class="categorias-grid">
+    <a class="categoria-card" href="fundaciones.html">
+      <h3>Fundaciones</h3>
+      <p>Calculadoras para elementos de apoyo y fundación de la construcción.</p>
+      <span>Zapatas · Pilotines · Vigas de fundación →</span>
+    </a>
+    <a class="categoria-card" href="estructuras.html">
+      <h3>Estructuras</h3>
+      <p>Herramientas para estimar materiales de los principales elementos estructurales.</p>
+      <span>Columnas · Vigas de encadenado · Vigas superiores · Vigas cintura →</span>
+    </a>
+    <a class="categoria-card" href="ambientes.html">
+      <h3>Ambientes</h3>
+      <p>Organizá medidas de locales, superficies de muros y descuentos de aberturas.</p>
+      <span>Medidas · Paredes · Puertas · Ventanas →</span>
+    </a>
+    <a class="categoria-card" href="otras-herramientas.html">
+      <h3>Otras herramientas</h3>
+      <p>Utilidades complementarias para planificar, calcular y organizar tu obra.</p>
+      <span>Ver herramientas →</span>
+    </a>
+  </div>
+</section>
+<section class="pro-banner" aria-label="Herramientas ContrucPro">
+  <h2>ContrucPro sigue creciendo</h2>
+  <p>Estamos preparando nuevas calculadoras y funciones para acompañarte en cada etapa de la obra. Las herramientas disponibles se irán incorporando progresivamente.</p>
+</section>
 
 <section id="informacion-calculadora" style="max-width:1100px;margin:28px auto;padding:28px 24px;background:rgba(0,0,0,.72);border:1px solid rgba(255,255,255,.18);border-radius:16px;line-height:1.65;color:#f4f4f4;">
   <h2 style="color:#fe9307;margin:0 0 14px;">Calculadora de materiales de construcción online</h2>
